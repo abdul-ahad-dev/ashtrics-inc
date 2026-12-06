@@ -10755,3 +10755,46 @@ video {
   color: #071826 !important;
   border-color: #E9A31D !important;
 }
+
+/* ==========================================================================
+   CORE SERVICES ("Start Smart. Stay Compliant.") LIGHT YELLOW & #E9A31D ICON BOXES
+   ========================================================================== */
+.core-services-section {
+  background-color: #FEF3C7 !important;
+  border-top: 1px solid #F3D082 !important;
+  border-bottom: 1px solid #F3D082 !important;
+}
+
+.core-services-section .section-title,
+.core-service-card h3 {
+  color: #071826 !important;
+}
+
+.core-services-section .section-subtitle,
+.core-service-card p {
+  color: #334155 !important;
+}
+
+.core-service-card {
+  background-color: #FFFFFF !important;
+  border: 1px solid #F3D082 !important;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.core-service-card:hover {
+  border-color: #E9A31D !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(7, 24, 38, 0.08);
+}
+
+.core-service-icon {
+  background-color: #E9A31D !important;
+  color: #071826 !important;
+  border-radius: 10px !important;
+  border: none !important;
+}
+
+.core-service-icon svg {
+  stroke: #071826 !important;
+  stroke-width: 1.5 !important;
+}
