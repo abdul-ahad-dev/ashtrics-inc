@@ -10770,31 +10770,34 @@ video {
   color: #071826 !important;
 }
 
-.core-services-section .section-subtitle,
-.core-service-card p {
+.core-services-section .section-subtitle {
   color: #334155 !important;
 }
 
+.core-service-card p {
+  color: #0F233D !important;
+}
+
 .core-service-card {
-  background-color: #FFFFFF !important;
-  border: 1px solid #F3D082 !important;
+  background-color: #E9A31D !important;
+  border: 1px solid #D9920B !important;
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .core-service-card:hover {
-  border-color: #E9A31D !important;
+  border-color: #071826 !important;
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(7, 24, 38, 0.08);
+  box-shadow: 0 10px 24px rgba(7, 24, 38, 0.12);
 }
 
 .core-service-icon {
-  background-color: #E9A31D !important;
-  color: #071826 !important;
+  background-color: #071826 !important;
+  color: #FFFFFF !important;
   border-radius: 10px !important;
   border: none !important;
 }
 
 .core-service-icon svg {
-  stroke: #071826 !important;
+  stroke: #FFFFFF !important;
   stroke-width: 1.5 !important;
 }
