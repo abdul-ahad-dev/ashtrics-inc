@@ -10801,3 +10801,157 @@ video {
   stroke: #FFFFFF !important;
   stroke-width: 1.5 !important;
 }
+
+/* ==========================================================================
+   DARK PRICING SECTION (#071826) & DOOLA-STYLE AUTO-SLIDING REVIEWS
+   ========================================================================== */
+#packagesPreview.packages-section {
+  background-color: #071826 !important;
+  color: #FFFFFF !important;
+  border-top: 2px solid #E9A31D !important;
+  border-bottom: 2px solid #E9A31D !important;
+}
+
+#packagesPreview .section-title {
+  color: #FFFFFF !important;
+}
+
+#packagesPreview .section-subtitle,
+#packagesPreview .switcher-label {
+  color: #CBD5E1 !important;
+}
+
+#packagesPreview .package-card {
+  background-color: #0F233D !important;
+  border: 1px solid #1E3A5F !important;
+  color: #FFFFFF !important;
+}
+
+#packagesPreview .package-card.featured-package {
+  border: 2px solid #E9A31D !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+#packagesPreview .package-tier-name,
+#packagesPreview .price-val,
+#packagesPreview .currency {
+  color: #FFFFFF !important;
+}
+
+#packagesPreview .package-target,
+#packagesPreview .period,
+#packagesPreview .fee-note,
+#packagesPreview .package-features li {
+  color: #CBD5E1 !important;
+}
+
+#packagesPreview .popular-ribbon {
+  background-color: #E9A31D !important;
+  color: #071826 !important;
+}
+
+#packagesPreview .pricing-note-box {
+  background-color: #0F233D !important;
+  border: 1px solid #1E3A5F !important;
+  color: #CBD5E1 !important;
+}
+
+#packagesPreview .pricing-note-box strong {
+  color: #E9A31D !important;
+}
+
+/* Doola-style Horizontal Auto-Sliding Reviews */
+.reviews-marquee-section {
+  background-color: #FEF3C7 !important;
+  padding: 72px 0;
+  overflow: hidden;
+  border-bottom: 1px solid #F3D082;
+}
+
+.reviews-marquee-section .section-title {
+  color: #071826 !important;
+}
+
+.reviews-marquee-section .section-subtitle {
+  color: #334155 !important;
+}
+
+.reviews-marquee-viewport {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 36px;
+}
+
+.reviews-marquee-track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  animation: reviews-scroll 34s linear infinite;
+}
+
+.reviews-marquee-viewport:hover .reviews-marquee-track,
+.reviews-marquee-viewport:focus-within .reviews-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes reviews-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reviews-marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    padding-inline: 16px;
+  }
+}
+
+.review-slide-card {
+  flex: 0 0 340px;
+  background: #FFFFFF;
+  border: 1px solid #F3D082;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 6px 18px rgba(7, 24, 38, 0.06);
+}
+
+.review-slide-card .review-stars {
+  color: #E9A31D;
+  font-size: 1.125rem;
+  letter-spacing: 0.1em;
+}
+
+.review-slide-card .review-quote {
+  margin: 0;
+  color: #071826;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.review-slide-card .review-author {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #E5E7EB;
+  padding-top: 10px;
+}
+
+.review-slide-card .review-author strong {
+  color: #071826;
+  font-size: 0.9375rem;
+}
+
+.review-slide-card .review-author span {
+  color: #475569;
+  font-size: 0.8125rem;
+}
